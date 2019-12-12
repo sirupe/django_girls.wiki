@@ -1,1 +1,1 @@
-Welcome to the django_girls wiki!
+시행착오에 대한 기록
