@@ -6,3 +6,4 @@
 ## 유용한 링크
   * [파이썬 팁](https://ddanggle.gitbooks.io/interpy-kr/content/)
   * [Blank and null](https://wayhome25.github.io/django/2017/09/23/django-blank-null/)
+  * [모델관계](https://nachwon.github.io/django-relationship/)
